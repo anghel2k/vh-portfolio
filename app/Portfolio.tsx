@@ -8,6 +8,7 @@ import HeroProjectBubbles from "./HeroProjectBubbles";
 import ClientLogoRail from "./ClientLogoRail";
 import PracticeOverview from "./PracticeOverview";
 import CompanyJourney from "./CompanyJourney";
+import DoodlFeature from "./DoodlFeature";
 import { usePreviewMotion } from "./usePreviewMotion";
 import { imageDimensions, optimizedSource } from "./imageDimensions";
 import { useModalFocus } from "./useModalFocus";
@@ -175,8 +176,8 @@ const copy = {
     trandingMediaLabel: "Selected Tranding project previews",
     sourceProject: "Open source",
     sideEyebrow: "Independent work",
-    sideTitle: "SIDE PROJECTS & EXPERIMENTS",
-    sideIntro: "Independent products and focused experiments outside my main timeline.",
+    sideTitle: "Apps developed by me",
+    sideIntro: "Independent applications, from concept and interface design to functional products.",
     spetaAlt: "SPETA legal workspace homepage",
     spetaCaption: ["Live beta / 2026", "Independent product development"],
     spetaTitle: "A Romanian legal workspace built around verifiable sources.",
@@ -287,8 +288,8 @@ const copy = {
     trandingMediaLabel: "Preview-uri din proiectele Tranding selectate",
     sourceProject: "Deschide sursa",
     sideEyebrow: "Proiecte independente",
-    sideTitle: "PROIECTE SECUNDARE & EXPERIMENTE",
-    sideIntro: "Produse independente și experimente punctuale din afara parcursului principal.",
+    sideTitle: "Aplicații dezvoltate de mine",
+    sideIntro: "Aplicații independente, dezvoltate de la concept și interfață până la un produs funcțional.",
     spetaAlt: "Pagina principală a workspace-ului juridic SPETA",
     spetaCaption: ["Beta live / 2026", "Dezvoltare independentă de produs"],
     spetaTitle: "Un workspace juridic românesc construit în jurul surselor verificabile.",
@@ -896,7 +897,7 @@ export default function Home({ cleanPreview = false, heroStudy = false }: { clea
         </section>
 
         <section className="sideProjectsSection" id="side-projects" aria-labelledby="side-projects-title">
-          <header className="sideProjectsHeader"><p className="eyebrow">{t.sideEyebrow}</p><h2 id="side-projects-title">{cleanPreview ? (language === "en" ? "Side projects & experiments" : "Proiecte personale & experimente") : t.sideTitle}</h2><p>{t.sideIntro}</p></header>
+          <header className="sideProjectsHeader"><p className="eyebrow">{t.sideEyebrow}</p><h2 id="side-projects-title">{t.sideTitle}</h2><p>{t.sideIntro}</p></header>
           <article className="spetaFeature">
             <div className="spetaIdentity">
               <span className="projectClassification">PRODUCT</span>
@@ -928,6 +929,7 @@ export default function Home({ cleanPreview = false, heroStudy = false }: { clea
               ))}
             </div>
           </section>
+          <DoodlFeature language={language} />
           <section className="sideSkillsBlock" aria-labelledby="side-skills-title">
             <header><p className="eyebrow">{t.skillsEyebrow}</p><h3 id="side-skills-title">{t.skillsTitle}</h3></header>
             <div className="skillGroups">

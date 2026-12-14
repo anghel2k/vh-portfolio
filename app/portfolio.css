@@ -952,3 +952,46 @@ body:has(.cleanPreview) { background:#f2f2f2; }
 .cleanPreview footer nav a { min-height:44px; display:inline-flex; align-items:center; gap:8px; }
 .cleanPreview footer a:hover { color:var(--ultra); }
 @media(max-width:700px) { .cleanPreview footer { align-items:flex-start; gap:8px; } .cleanPreview footer>span { flex-basis:100%; } .cleanPreview footer nav { width:100%; justify-content:space-between; gap:8px 16px; } }
+
+/* Independent apps: keep product identity in the content, with quiet shared controls. */
+.cleanPreview .doodlFeature { margin-top:clamp(64px,7vw,100px); scroll-margin-top:100px; }
+.cleanPreview .doodlOverview { display:grid; grid-template-columns:1fr 1.2fr; gap:14%; padding:32px; border-radius:22px; background:#eceef9; }
+.cleanPreview .doodlIdentity,.cleanPreview .doodlCopy { min-width:0; }
+.cleanPreview .doodlProject { margin:0 0 18px; font-size:13px; color:#626262; }
+.cleanPreview .doodlWordmark { color:#2340c4; font-size:clamp(54px,6vw,80px); font-weight:700; letter-spacing:-.07em; line-height:1; }
+.cleanPreview .doodlWordmark>span { color:#d8322f; }
+.cleanPreview .doodlStatus { display:inline-flex; align-items:center; gap:8px; margin-top:26px; padding:9px 12px; background:rgba(255,255,255,.82); border-radius:999px; font-size:12px; line-height:1.4; font-weight:600; }
+.cleanPreview .doodlStatus>span { width:6px; height:6px; flex:none; border-radius:50%; background:#2340c4; }
+.cleanPreview .doodlStores { max-width:270px; margin-top:12px; font-size:13px; line-height:1.5; color:#626262; }
+.cleanPreview .doodlCopy h3 { font-size:clamp(30px,3.5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-.04em; text-wrap:balance; }
+.cleanPreview .doodlCopy>p { margin-top:24px; font-size:18px; line-height:1.5; color:#454850; }
+.cleanPreview .doodlCopy dl { margin-top:28px; display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:20px; }
+.cleanPreview .doodlCopy dt { color:#626262; font-size:12px; margin-bottom:8px; }
+.cleanPreview .doodlCopy dd { font-size:15px; line-height:1.5; overflow-wrap:anywhere; }
+.cleanPreview .doodlFeatures { margin-top:24px; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:10px 20px; }
+.cleanPreview .doodlFeatures li { display:flex; align-items:center; gap:7px; color:#454850; font-size:12px; line-height:1.5; }
+.cleanPreview .doodlFeatures svg { width:14px; height:14px; flex:none; color:#2340c4; }
+.cleanPreview .doodlGallery { margin-top:24px; }
+.cleanPreview .doodlGalleryHeader { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-bottom:18px; }
+.cleanPreview .doodlGalleryHeader>span { color:#626262; font-size:13px; }
+.cleanPreview .doodlPreviewChoices { display:flex; flex-wrap:wrap; gap:6px; }
+.cleanPreview .doodlPreviewChoices button { min-height:44px; padding:10px 14px; color:#454850; background:#e9e9e9; border-radius:14px; font-size:12px; font-weight:600; line-height:1.4; cursor:pointer; transition:background-color .18s,color .18s; }
+.cleanPreview .doodlPreviewChoices button[aria-pressed="true"] { color:#fff; background:#2340c4; }
+.cleanPreview .doodlPreviewChoices button:hover:not([aria-pressed="true"]) { background:#dfe3f4; color:#2340c4; }
+.cleanPreview .doodlPreviewLink { display:block; position:relative; overflow:hidden; border-radius:22px; background:#fbfaf6; }
+.cleanPreview .doodlPreviewLink>img { display:block; width:100%; height:auto; }
+.cleanPreview .doodlExpand { position:absolute; right:14px; bottom:14px; width:44px; height:44px; display:grid; place-items:center; color:#2340c4; background:rgba(255,255,255,.96); border-radius:14px; }
+.cleanPreview .doodlExpand svg { width:20px; height:20px; }
+.cleanPreview .doodlPreviewLink:hover .doodlExpand { background:#2340c4; color:white; }
+.cleanPreview .doodlGallery figcaption { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; padding-top:16px; font-size:13px; line-height:1.5; }
+.cleanPreview .doodlGallery figcaption strong { font-weight:600; }
+.cleanPreview .doodlGallery figcaption>span { color:#626262; }
+@media(max-width:1000px) { .cleanPreview .doodlOverview { gap:8%; } }
+@media(max-width:700px) { .cleanPreview .doodlOverview { padding:24px; grid-template-columns:1fr; gap:32px; } .cleanPreview .doodlCopy h3 { font-size:34px; } .cleanPreview .doodlCopy>p { font-size:16px; } .cleanPreview .doodlCopy dl { grid-template-columns:1fr; gap:16px; } .cleanPreview .doodlGalleryHeader { align-items:flex-start; flex-direction:column; } .cleanPreview .doodlPreviewChoices { width:100%; } .cleanPreview .doodlPreviewChoices button { flex:1; min-width:0; } .cleanPreview .doodlGallery figcaption { flex-direction:column; } .cleanPreview .doodlExpand { width:36px; height:36px; right:8px; bottom:8px; border-radius:12px; } }
+@media(prefers-reduced-motion:reduce) { .cleanPreview .doodlPreviewChoices button { transition:none; } }
+
+.cleanPreview .doodlCopy>p { font-weight:400; }
+.cleanPreview .doodlSwipeHint { display:none; }
+.cleanPreview .doodlPreviewViewport { border-radius:22px; overflow-x:auto; overscroll-behavior-inline:contain; }
+.cleanPreview .doodlPreviewViewport:focus-visible { outline:2px solid var(--ultra); outline-offset:5px; }
+@media(max-width:700px) { .cleanPreview .doodlPreviewLink { width:760px; } .cleanPreview .doodlSwipeHint { display:block; margin:0 0 12px; color:#626262; font-size:12px; line-height:1.5; } }
