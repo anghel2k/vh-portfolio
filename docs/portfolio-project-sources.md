@@ -72,3 +72,10 @@ The existing eight projects and their personal role/crew details are preserved, 
 Imported only referenced public media/brand assets (28 source files), not the Digital Stage website code. The three largest new clips have H.264/AAC delivery copies with faststart and unchanged dimensions/content; originals remain in the read-only Digital Stage source. Added responsive WebP candidates incrementally, preserving previously generated immutable asset bytes. Logo ribbon now de-duplicates shared brand assets across campaigns and requests candidates appropriate to its small slots.
 
 Validation: build and TypeScript pass; 48 responsive project states across EN/RO at 320/390/768/1440px pass, plus eight post-fix Kaufland states. Fourteen videos play and seek, including both portrait formats and existing Nutline clips. All 43 gallery/ribbon images decode; 17 unique ribbon logos; no final failed requests, duplicate image entries or runtime errors. Six dialog focus/restore checks pass. FrameBreed Croco and Digital Stage House of Errors remain. Measurements are in `digitalstage-update-2026-12-14.json`.
+
+
+## Compact case study layout — 14 December 2026
+
+Reduced case-study heading sizes, outer spacing, task-card padding and credit-grid gaps. Context/facts and personal contribution sit side by side from 1000px, stacking on narrower screens. Logos in the light project-detail layer use a charcoal filter; gallery and ribbon logos retain their existing treatment. All project copy, media and credits remain intact. Outcome is an ordinary content block rather than a nested complementary landmark.
+
+Validation: production build/TypeScript pass; 200 responsive layout states, 80 axe accessibility states and keyboard/nested-viewer/navigation checks for all 20 projects pass. No runtime errors or residual inert background. Detailed results in `project-layout-2026-12-14.json`.

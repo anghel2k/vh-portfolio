@@ -736,25 +736,27 @@ export default function Home({ cleanPreview = false, heroStudy = false }: { clea
                     <div className="projectHeadingCopy"><p className="eyebrow">{cleanPreview ? activeProject.classification : projectCopy.discipline}</p>
                     <h2 id="project-detail-title">{activeProject.title}</h2></div>
                   </div>
-                  <div className="projectDetailContext">
-                    <dl className="projectQuickFacts">
-                      <div><dt>{t.projectType}</dt><dd>{cleanPreview ? projectCopy.projectType : `${activeProject.classification} / ${projectCopy.projectType}`}</dd></div>
-                      {"year" in activeProject && <div><dt>{t.projectYear}</dt><dd>{activeProject.year}</dd></div>}
-                      <div><dt>{t.contribution}</dt><dd>{projectCopy.discipline}</dd></div>
-                      <div><dt>{t.projectStudio}</dt><dd>{activeProject.studio}</dd></div>
-                    </dl>
-                    <span>{t.projectContext}</span>
-                    <p>{projectCopy.note}</p>
+                  <div className="projectSummaryGrid">
+                    <div className="projectDetailContext">
+                      <dl className="projectQuickFacts">
+                        <div><dt>{t.projectType}</dt><dd>{cleanPreview ? projectCopy.projectType : `${activeProject.classification} / ${projectCopy.projectType}`}</dd></div>
+                        {"year" in activeProject && <div><dt>{t.projectYear}</dt><dd>{activeProject.year}</dd></div>}
+                        <div><dt>{t.contribution}</dt><dd>{projectCopy.discipline}</dd></div>
+                        <div><dt>{t.projectStudio}</dt><dd>{activeProject.studio}</dd></div>
+                      </dl>
+                      <span>{t.projectContext}</span>
+                      <p>{projectCopy.note}</p>
+                    </div>
+                    <section className="projectWorkRecord" aria-labelledby="project-work-title">
+                      <header><p className="eyebrow">{t.contribution}</p><h3 id="project-work-title">{t.responsibilityRecord}</h3></header>
+                      <div className="projectWorkDetails">
+                        <p>{projectCopy.role}</p>
+                        <ul>{projectCopy.work.map((item) => <li key={item}>{cleanPreview && <span className="projectWorkIcon" aria-hidden="true"><CheckIcon /></span>}<span>{item}</span></li>)}</ul>
+                      </div>
+                      <div className="projectOutcome"><span>{t.projectOutcome}</span><p>{projectCopy.outcome}</p></div>
+                    </section>
                   </div>
                 </div>
-                <section className="projectWorkRecord" aria-labelledby="project-work-title">
-                  <header><p className="eyebrow">{t.contribution}</p><h3 id="project-work-title">{t.responsibilityRecord}</h3></header>
-                  <div className="projectWorkDetails">
-                    <p>{projectCopy.role}</p>
-                    <ul>{projectCopy.work.map((item) => <li key={item}>{cleanPreview && <span className="projectWorkIcon" aria-hidden="true"><CheckIcon /></span>}<span>{item}</span></li>)}</ul>
-                  </div>
-                  <aside className="projectOutcome"><span>{t.projectOutcome}</span><p>{projectCopy.outcome}</p></aside>
-                </section>
                 <section className="projectMedia" aria-label={t.projectMedia}>
                   {activeProject.media.map((item, index) => (
                     <figure key={`${item.src}-${index}`}>

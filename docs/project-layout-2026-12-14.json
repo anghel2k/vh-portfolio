@@ -1,0 +1,193 @@
+{
+  "layoutStates": 200,
+  "layoutFailures": [],
+  "accessibilityStates": 80,
+  "accessibilityFailures": [],
+  "interactions": [
+    {
+      "id": "new-balance",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "RAYE / Click Clack Symphony",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "raye",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Mentos / Mammoth",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "mentos-mammoth",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Croco / The Baking Crocodile",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "croco",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "IG / Fat Cats",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "ig-fat-cats",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "MacuShield / Planeta Solaria",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "macushield",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Salt Bank / Christmas",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "salt-bank",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "New Balance \u2014 Gator Run",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-kaufland-mamica",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "OAK / Sofa & Table",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-oak",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Croco / Christmas",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-croco-christmas",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Old Spice / Gifting",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-old-spice",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Virgin Media / 30s TVC",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-virgin-media",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "eMAG / Wallet",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-emag-wallet",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "eMAG / Crazy Days \u2014 Ada WWE",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-emag-crazy-days",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "S.Pellegrino / Ciao! Paris",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-san-pellegrino",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Nutline / Seasonal films & Christmas",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-nutline",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Heineken / Fans Have More Friends",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-heineken",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Hidrofugal / 100 Jahre",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-hidrofugal",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Kaufland / AI Film",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-kaufland",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "House of Errors \u2014 Selected Campaigns",
+      "reset": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-house-of-errors",
+      "trap": true,
+      "nested": true,
+      "mediaReturn": true,
+      "next": "Kaufland / Mother & Child",
+      "reset": true,
+      "restored": true
+    }
+  ],
+  "errors": [],
+  "inert": 0,
+  "scope": "Compact project details, all 20 FrameBreed and Digital Stage projects, EN/RO, widths 320/390/768/1024/1440.",
+  "build": "Production build and TypeScript passed.",
+  "visualReview": "Kaufland desktop 1440x900 and mobile 390x844; eMAG long title 1366x768. Kaufland desktop media starts at 486px."
+}
