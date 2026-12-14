@@ -52,3 +52,23 @@ Status is explicitly preparing for launch, with planned App Store and Google Pla
 Two screenshot composites are extracted intact from page 2 and encoded as 1600px WebP images under `public/side-projects/doodl/`; the original PDF and internal architecture/algorithms are not published. No Claude/private client demo link is published. The listed presentation hostname could not be resolved during this session, so no unverified website link or store badge is displayed.
 
 Validation: production build and TypeScript pass. Sixteen responsive gallery states (EN/RO, two previews, 320/390/768/1440px) pass without page/text overflow, duplicate IDs or runtime errors. Both previews decode at 1600px; keyboard selection and opening the full-size image work. The native mobile preview viewport scrolls using the keyboard and resets to its start when switching previews. SPETA remains immediately before doodl. in the document order.
+
+## Digital Stage selection refresh — 14 December 2026
+
+Compared the public `https://digitalstage.ro/` project dataset (`glass.js?v=20261214b`) with the existing portfolio and the authorized chat **Creează site portofoliu AI**. The public dataset is byte-identical to the local Digital Stage source snapshot used for media import; that source project was read only.
+
+Added five distinct projects, preserving the studio’s current ordering and descriptions:
+
+- [Kaufland — Mother & Child](https://digitalstage.ro/kaufland-mamica): Full AI, 2026, 30-second film in TV 16:9 and social 9:16. Workflow/year and first-position selection were explicitly confirmed in the source chat.
+- [OAK — Sofa & Table](https://digitalstage.ro/oak): Hybrid, 2026, two 20-second films; filmed set, background replacement and VFX. Uses the selected tree thumbnail and supplied Oak Furnitureland logo.
+- [Croco — Christmas](https://digitalstage.ro/croco-christmas): Film, 2026, 30 seconds; title and neutral film classification follow the latest published copy. This is separate from the existing FrameBreed Baking Crocodile project. Uses the approved clean Croco wordmark.
+- [Old Spice — Gifting](https://digitalstage.ro/old-spice): Hybrid, 2026, 20-second TVC plus its making-of. Uses the published custom thumbnail and original transparent brand mark.
+- [eMAG Crazy Days — Ada WWE](https://digitalstage.ro/emag-crazy-days): Hybrid, 2026, 12-second final film plus original before-postproduction clip. The existing viewer presents those as individually selectable media, consistent with the older Wallet entry.
+
+Refreshed [Nutline](https://digitalstage.ro/nutline) to seasonal films / Christmas, 2026: adds Christmas 1:1 and 4:5, the published Christmas thumbnail and updated bilingual scope. Football, Summer and Back to School remain. Four films are represented by five media variants.
+
+The existing eight projects and their personal role/crew details are preserved, including the owner-curated House of Errors entry. The five new project entries use the established Producer / team-coordination role; no additional directors, agencies or unconfirmed specialist contributions are invented. The selection now contains thirteen projects.
+
+Imported only referenced public media/brand assets (28 source files), not the Digital Stage website code. The three largest new clips have H.264/AAC delivery copies with faststart and unchanged dimensions/content; originals remain in the read-only Digital Stage source. Added responsive WebP candidates incrementally, preserving previously generated immutable asset bytes. Logo ribbon now de-duplicates shared brand assets across campaigns and requests candidates appropriate to its small slots.
+
+Validation: build and TypeScript pass; 48 responsive project states across EN/RO at 320/390/768/1440px pass, plus eight post-fix Kaufland states. Fourteen videos play and seek, including both portrait formats and existing Nutline clips. All 43 gallery/ribbon images decode; 17 unique ribbon logos; no final failed requests, duplicate image entries or runtime errors. Six dialog focus/restore checks pass. FrameBreed Croco and Digital Stage House of Errors remain. Measurements are in `digitalstage-update-2026-12-14.json`.

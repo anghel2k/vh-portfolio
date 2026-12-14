@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-14",
+  "layoutStates": 48,
+  "layoutFailures": [],
+  "videos": [
+    {
+      "id": "digitalstage-kaufland-mamica",
+      "index": 0,
+      "src": "http://127.0.0.1:3100/digitalstage/media/kaufland-mamica/tv-16x9.mp4",
+      "duration": 30,
+      "time": 5.000223,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-kaufland-mamica",
+      "index": 1,
+      "src": "http://127.0.0.1:3100/digitalstage/media/kaufland-mamica/social-9x16.mp4",
+      "duration": 30,
+      "time": 5.000162,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "digitalstage-oak",
+      "index": 0,
+      "src": "http://127.0.0.1:3100/digitalstage/media/oak/sofa.mp4",
+      "duration": 20.01,
+      "time": 5.000148,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-oak",
+      "index": 1,
+      "src": "http://127.0.0.1:3100/digitalstage/media/oak/table.mp4",
+      "duration": 20.01,
+      "time": 5.000155,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-croco-christmas",
+      "index": 0,
+      "src": "http://127.0.0.1:3100/digitalstage/media/croco-christmas/film.mp4",
+      "duration": 30,
+      "time": 5.000147,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-old-spice",
+      "index": 0,
+      "src": "http://127.0.0.1:3100/digitalstage/media/old-spice/film.mp4",
+      "duration": 20.01,
+      "time": 5.000154,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-old-spice",
+      "index": 1,
+      "src": "http://127.0.0.1:3100/digitalstage/media/old-spice/making-of.mp4",
+      "duration": 34.005,
+      "time": 5.000147,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-emag-crazy-days",
+      "index": 0,
+      "src": "http://127.0.0.1:3100/digitalstage/media/emag-crazy-days/ada-wwe-after.mp4",
+      "duration": 12.01,
+      "time": 5.00011,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-emag-crazy-days",
+      "index": 1,
+      "src": "http://127.0.0.1:3100/digitalstage/media/emag-crazy-days/ada-wwe-before.mp4",
+      "duration": 12.01,
+      "time": 5.000155,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-nutline",
+      "index": 0,
+      "src": "http://127.0.0.1:3100/digitalstage/media/nutline/christmas-1x1.mp4",
+      "duration": 6.036,
+      "time": 3.018091,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": "digitalstage-nutline",
+      "index": 1,
+      "src": "http://127.0.0.1:3100/digitalstage/media/nutline/christmas-4x5.mp4",
+      "duration": 6.036,
+      "time": 3.018154,
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "id": "digitalstage-nutline",
+      "index": 2,
+      "src": "http://127.0.0.1:3100/digitalstage/media/nutline/football.mp4",
+      "duration": 6.122667,
+      "time": 3.061434,
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "id": "digitalstage-nutline",
+      "index": 3,
+      "src": "http://127.0.0.1:3100/digitalstage/media/nutline/summer.mp4",
+      "duration": 6.122667,
+      "time": 3.062696,
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "id": "digitalstage-nutline",
+      "index": 4,
+      "src": "http://127.0.0.1:3100/digitalstage/media/nutline/back-to-school.mp4",
+      "duration": 6.08,
+      "time": 3.040111,
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "interactions": [
+    {
+      "id": "digitalstage-kaufland-mamica",
+      "trap": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-oak",
+      "trap": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-croco-christmas",
+      "trap": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-old-spice",
+      "trap": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-emag-crazy-days",
+      "trap": true,
+      "restored": true
+    },
+    {
+      "id": "digitalstage-nutline",
+      "trap": true,
+      "restored": true
+    }
+  ],
+  "finalImagesAndLogos": {
+    "images": {
+      "count": 43,
+      "broken": []
+    },
+    "logos": 17,
+    "layouts": [
+      {
+        "lang": "en",
+        "width": 320,
+        "overflow": false
+      },
+      {
+        "lang": "en",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "lang": "en",
+        "width": 768,
+        "overflow": false
+      },
+      {
+        "lang": "en",
+        "width": 1440,
+        "overflow": false
+      },
+      {
+        "lang": "ro",
+        "width": 320,
+        "overflow": false
+      },
+      {
+        "lang": "ro",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "lang": "ro",
+        "width": 768,
+        "overflow": false
+      },
+      {
+        "lang": "ro",
+        "width": 1440,
+        "overflow": false
+      }
+    ],
+    "failed": []
+  },
+  "videoDelivery": [
+    {
+      "path": "public/digitalstage/media/old-spice/film.mp4",
+      "before": 25295540,
+      "after": 7939385
+    },
+    {
+      "path": "public/digitalstage/media/old-spice/making-of.mp4",
+      "before": 25605151,
+      "after": 13625829
+    },
+    {
+      "path": "public/digitalstage/media/emag-crazy-days/ada-wwe-after.mp4",
+      "before": 12895279,
+      "after": 4908443
+    }
+  ]
+}

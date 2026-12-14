@@ -995,3 +995,9 @@ body:has(.cleanPreview) { background:#f2f2f2; }
 .cleanPreview .doodlPreviewViewport { border-radius:22px; overflow-x:auto; overscroll-behavior-inline:contain; }
 .cleanPreview .doodlPreviewViewport:focus-visible { outline:2px solid var(--ultra); outline-offset:5px; }
 @media(max-width:700px) { .cleanPreview .doodlPreviewLink { width:760px; } .cleanPreview .doodlSwipeHint { display:block; margin:0 0 12px; color:#626262; font-size:12px; line-height:1.5; } }
+
+/* Shared Croco lettering across its two distinct studio campaigns. */
+.cleanPreview .projectLoopCard[data-project="digitalstage-croco-christmas"] .projectLoopLogo img { width:60%; }
+.cleanPreview .clientLogo[data-brand="digitalstage-oak"] { width:96px; }
+.cleanPreview .clientLogo[data-brand="digitalstage-old-spice"] { width:136px; }
+.cleanPreview .clientLogo[data-brand="digitalstage-kaufland-mamica"] { width:88px; }

@@ -49,9 +49,29 @@ const dimensions: Record<string, { width: number; height: number }> = {
     "width": 1518,
     "height": 668
   },
+  "/digitalstage/logos/oak.svg": {
+    "width": 228,
+    "height": 148
+  },
+  "/digitalstage/logos/old-spice.png": {
+    "width": 1280,
+    "height": 622
+  },
   "/digitalstage/logos/virgin-media.png": {
     "width": 1280,
     "height": 745
+  },
+  "/digitalstage/media/croco-christmas/poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/digitalstage/media/emag-crazy-days/ada-wwe-before-poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/digitalstage/media/emag-crazy-days/ada-wwe-poster.jpg": {
+    "width": 1920,
+    "height": 1080
   },
   "/digitalstage/media/emag-wallet/wallet-1a-before-poster.jpg": {
     "width": 960,
@@ -73,9 +93,25 @@ const dimensions: Record<string, { width: number; height: number }> = {
     "width": 1400,
     "height": 788
   },
+  "/digitalstage/media/kaufland-mamica/social-poster.jpg": {
+    "width": 1080,
+    "height": 1920
+  },
+  "/digitalstage/media/kaufland-mamica/tv-poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
   "/digitalstage/media/nutline/back-to-school-poster.jpg": {
     "width": 640,
     "height": 800
+  },
+  "/digitalstage/media/nutline/christmas-4x5-poster.jpg": {
+    "width": 1080,
+    "height": 1350
+  },
+  "/digitalstage/media/nutline/christmas-still-v2.png": {
+    "width": 1080,
+    "height": 1080
   },
   "/digitalstage/media/nutline/football-poster.jpg": {
     "width": 640,
@@ -85,9 +121,33 @@ const dimensions: Record<string, { width: number; height: number }> = {
     "width": 640,
     "height": 800
   },
+  "/digitalstage/media/oak/sofa-poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/digitalstage/media/oak/table-poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/digitalstage/media/oak/thumbnail.jpg": {
+    "width": 1920,
+    "height": 1074
+  },
+  "/digitalstage/media/old-spice/making-of-poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/digitalstage/media/old-spice/poster-v2.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
   "/digitalstage/media/virgin-media/poster.jpg": {
     "width": 1280,
     "height": 720
+  },
+  "/digitalstage/media/work-thumbnails/emag-crazy-days-v2.jpg": {
+    "width": 1920,
+    "height": 1080
   },
   "/digitalstage/media/work-thumbnails/emag-wallet-custom.jpg": {
     "width": 2000,
@@ -101,9 +161,17 @@ const dimensions: Record<string, { width: number; height: number }> = {
     "width": 1227,
     "height": 803
   },
+  "/digitalstage/media/work-thumbnails/nutline-christmas-v2.jpg": {
+    "width": 1080,
+    "height": 1080
+  },
   "/digitalstage/media/work-thumbnails/nutline-football-custom.jpg": {
     "width": 2000,
     "height": 2000
+  },
+  "/digitalstage/media/work-thumbnails/old-spice-custom.jpg": {
+    "width": 1920,
+    "height": 1080
   },
   "/digitalstage/media/work-thumbnails/san-pellegrino-custom.jpg": {
     "width": 2000,
@@ -156,6 +224,10 @@ const dimensions: Record<string, { width: number; height: number }> = {
   "/identity/veliumin-logo.svg": {
     "width": 1046,
     "height": 142
+  },
+  "/og-portfolio.png": {
+    "width": 1200,
+    "height": 630
   },
   "/og.png": {
     "width": 1730,
@@ -344,6 +416,14 @@ const dimensions: Record<string, { width: number; height: number }> = {
   "/projects/san-pellegrino/san-pellegrino-logo.png": {
     "width": 1280,
     "height": 365
+  },
+  "/side-projects/doodl/daily-drawing.webp": {
+    "width": 1600,
+    "height": 854
+  },
+  "/side-projects/doodl/friends-games.webp": {
+    "width": 1600,
+    "height": 854
   },
   "/side-projects/speta-answer.png": {
     "width": 1800,

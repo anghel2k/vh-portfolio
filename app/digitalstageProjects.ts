@@ -3,6 +3,268 @@ import type { PortfolioProject } from "./projectTypes";
 
 export const digitalstageProjects: readonly PortfolioProject[] = [
   {
+    "id": "digitalstage-kaufland-mamica",
+    "title": "Kaufland / Mother & Child",
+    "classification": "FULL AI",
+    "studio": "Digital Stage",
+    "year": 2026,
+    "image": "/digitalstage/media/kaufland-mamica/tv-poster.jpg",
+    "logo": "/projects/kaufland/kaufland-logo-white.png",
+    "media": [
+      {
+        "type": "video",
+        "src": "/digitalstage/media/kaufland-mamica/tv-16x9.mp4",
+        "poster": "/digitalstage/media/kaufland-mamica/tv-poster.jpg",
+        "label": "Mother & Child / TV / 16:9"
+      },
+      {
+        "type": "video",
+        "src": "/digitalstage/media/kaufland-mamica/social-9x16.mp4",
+        "poster": "/digitalstage/media/kaufland-mamica/social-poster.jpg",
+        "label": "Mother & Child / Social / 9:16"
+      }
+    ],
+    "en": {
+      "projectType": "AI-generated commercial",
+      "outcome": "30-SECOND FILM · TV & SOCIAL",
+      "note": "A fully AI-generated 30-second Kaufland film following a mother and her child, delivered for TV and vertical social.",
+      "role": "Producer, coordinating a team across retouching, video and hybrid AI / VFX production.",
+      "discipline": "Production / Team coordination",
+      "work": [
+        "Production coordination",
+        "Coordination across retouching, video and AI / VFX teams"
+      ],
+      "credits": [
+        [
+          "Production",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Production role confirmed by Robert Anghel. Project descriptions and media from the Digital Stage portfolio."
+    },
+    "ro": {
+      "projectType": "Reclamă realizată cu AI",
+      "outcome": "Un film de 30 de secunde, în formate TV și social.",
+      "note": "Un film Kaufland realizat integral cu AI, despre o mamă și copilul ei, cu versiuni pentru TV și social media.",
+      "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
+      "discipline": "Producție / Coordonarea echipei",
+      "work": [
+        "Coordonarea producției",
+        "Coordonarea echipelor de retuș, video și AI / VFX"
+      ],
+      "credits": [
+        [
+          "Producție",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Rol de producție confirmat de Robert Anghel. Descrierile și materialele provin din portofoliul Digital Stage."
+    }
+  },
+  {
+    "id": "digitalstage-oak",
+    "title": "OAK / Sofa & Table",
+    "classification": "HYBRID",
+    "studio": "Digital Stage",
+    "year": 2026,
+    "image": "/digitalstage/media/oak/thumbnail.jpg",
+    "logo": "/digitalstage/logos/oak.svg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/digitalstage/media/oak/sofa.mp4",
+        "poster": "/digitalstage/media/oak/sofa-poster.jpg",
+        "label": "Sofa / film"
+      },
+      {
+        "type": "video",
+        "src": "/digitalstage/media/oak/table.mp4",
+        "poster": "/digitalstage/media/oak/table-poster.jpg",
+        "label": "Table / film"
+      }
+    ],
+    "en": {
+      "projectType": "Hybrid furniture films",
+      "outcome": "2 FILMS · 20 SECONDS EACH",
+      "note": "Two furniture films for OAK, combining a filmed set with background replacement and VFX to create an immersive world around the furniture.",
+      "role": "Producer, coordinating a team across retouching, video and hybrid AI / VFX production.",
+      "discipline": "Production / Team coordination",
+      "work": [
+        "Production coordination",
+        "Coordination across retouching, video and AI / VFX teams"
+      ],
+      "credits": [
+        [
+          "Production",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Production role confirmed by Robert Anghel. Project descriptions and media from the Digital Stage portfolio."
+    },
+    "ro": {
+      "projectType": "Filme hibride pentru mobilier",
+      "outcome": "Două filme de câte 20 de secunde.",
+      "note": "Două filme pentru OAK, care combină un decor filmat cu înlocuirea fundalului și VFX pentru a construi un univers în jurul pieselor de mobilier.",
+      "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
+      "discipline": "Producție / Coordonarea echipei",
+      "work": [
+        "Coordonarea producției",
+        "Coordonarea echipelor de retuș, video și AI / VFX"
+      ],
+      "credits": [
+        [
+          "Producție",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Rol de producție confirmat de Robert Anghel. Descrierile și materialele provin din portofoliul Digital Stage."
+    }
+  },
+  {
+    "id": "digitalstage-croco-christmas",
+    "title": "Croco / Christmas",
+    "classification": "FILM",
+    "studio": "Digital Stage",
+    "year": 2026,
+    "image": "/digitalstage/media/croco-christmas/poster.jpg",
+    "logo": "/projects/brand-logos/croco-wordmark-vector.svg",
+    "media": [
+      {
+        "type": "video",
+        "src": "/digitalstage/media/croco-christmas/film.mp4",
+        "poster": "/digitalstage/media/croco-christmas/poster.jpg",
+        "label": "Christmas / film"
+      }
+    ],
+    "en": {
+      "projectType": "Christmas film",
+      "outcome": "1 FILM · 30 SECONDS",
+      "note": "A Christmas film featuring Santa and the Croco character in a festive winter world.",
+      "role": "Producer, coordinating a team across retouching, video and hybrid AI / VFX production.",
+      "discipline": "Production / Team coordination",
+      "work": [
+        "Production coordination",
+        "Coordination across retouching, video and AI / VFX teams"
+      ],
+      "credits": [
+        [
+          "Production",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Production role confirmed by Robert Anghel. Project descriptions and media from the Digital Stage portfolio."
+    },
+    "ro": {
+      "projectType": "Film de Crăciun",
+      "outcome": "Un film de 30 de secunde.",
+      "note": "Un film de Crăciun cu Moș Crăciun și personajul Croco, într-un univers festiv de iarnă.",
+      "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
+      "discipline": "Producție / Coordonarea echipei",
+      "work": [
+        "Coordonarea producției",
+        "Coordonarea echipelor de retuș, video și AI / VFX"
+      ],
+      "credits": [
+        [
+          "Producție",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Rol de producție confirmat de Robert Anghel. Descrierile și materialele provin din portofoliul Digital Stage."
+    }
+  },
+  {
+    "id": "digitalstage-old-spice",
+    "title": "Old Spice / Gifting",
+    "classification": "HYBRID",
+    "studio": "Digital Stage",
+    "year": 2026,
+    "image": "/digitalstage/media/work-thumbnails/old-spice-custom.jpg",
+    "logo": "/digitalstage/logos/old-spice.png",
+    "media": [
+      {
+        "type": "video",
+        "src": "/digitalstage/media/old-spice/film.mp4",
+        "poster": "/digitalstage/media/old-spice/poster-v2.jpg",
+        "label": "Gifting / film"
+      },
+      {
+        "type": "video",
+        "src": "/digitalstage/media/old-spice/making-of.mp4",
+        "poster": "/digitalstage/media/old-spice/making-of-poster.jpg",
+        "label": "Gifting / behind the scenes"
+      }
+    ],
+    "en": {
+      "projectType": "Hybrid TV commercial",
+      "outcome": "20-SECOND FILM · MAKING OF",
+      "note": "A hybrid Old Spice film combining filmed performers with digitally built environments. Explore the final film and the making-of to see the production process.",
+      "role": "Producer, coordinating a team across retouching, video and hybrid AI / VFX production.",
+      "discipline": "Production / Team coordination",
+      "work": [
+        "Production coordination",
+        "Coordination across retouching, video and AI / VFX teams"
+      ],
+      "credits": [
+        [
+          "Production",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Production role confirmed by Robert Anghel. Project descriptions and media from the Digital Stage portfolio."
+    },
+    "ro": {
+      "projectType": "Reclamă TV hibridă",
+      "outcome": "Un film de 20 de secunde și un making-of.",
+      "note": "Un film Old Spice hibrid, care combină actori filmați cu medii construite digital. Filmul final și making-of-ul prezintă rezultatul și procesul de producție.",
+      "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
+      "discipline": "Producție / Coordonarea echipei",
+      "work": [
+        "Coordonarea producției",
+        "Coordonarea echipelor de retuș, video și AI / VFX"
+      ],
+      "credits": [
+        [
+          "Producție",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Rol de producție confirmat de Robert Anghel. Descrierile și materialele provin din portofoliul Digital Stage."
+    }
+  },
+  {
     "id": "digitalstage-virgin-media",
     "title": "Virgin Media / 30s TVC",
     "classification": "HYBRID",
@@ -121,6 +383,73 @@ export const digitalstageProjects: readonly PortfolioProject[] = [
       "projectType": "Două spoturi TV",
       "outcome": "Două filme și două clipuri înainte de postproducție.",
       "note": "Două spoturi TV eMAG Wallet, de la actori filmați pe green screen până la filmele finale.",
+      "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
+      "discipline": "Producție / Coordonarea echipei",
+      "work": [
+        "Coordonarea producției",
+        "Coordonarea echipelor de retuș, video și AI / VFX"
+      ],
+      "credits": [
+        [
+          "Producție",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Rol de producție confirmat de Robert Anghel. Descrierile și materialele provin din portofoliul Digital Stage."
+    }
+  },
+  {
+    "id": "digitalstage-emag-crazy-days",
+    "title": "eMAG / Crazy Days — Ada WWE",
+    "classification": "HYBRID",
+    "studio": "Digital Stage",
+    "year": 2026,
+    "image": "/digitalstage/media/work-thumbnails/emag-crazy-days-v2.jpg",
+    "logo": "/digitalstage/logos/emag.png",
+    "media": [
+      {
+        "type": "video",
+        "src": "/digitalstage/media/emag-crazy-days/ada-wwe-after.mp4",
+        "poster": "/digitalstage/media/emag-crazy-days/ada-wwe-poster.jpg",
+        "label": "Ada WWE / Before & After"
+      },
+      {
+        "type": "video",
+        "src": "/digitalstage/media/emag-crazy-days/ada-wwe-before.mp4",
+        "poster": "/digitalstage/media/emag-crazy-days/ada-wwe-before-poster.jpg",
+        "label": "Ada WWE / before post-production"
+      }
+    ],
+    "en": {
+      "projectType": "Hybrid commercial",
+      "outcome": "12-SECOND FILM · BEFORE & AFTER",
+      "note": "Ada WWE for eMAG Crazy Days. Filmed performances transformed into a wrestling arena, with the original plates available in Before / After.",
+      "role": "Producer, coordinating a team across retouching, video and hybrid AI / VFX production.",
+      "discipline": "Production / Team coordination",
+      "work": [
+        "Production coordination",
+        "Coordination across retouching, video and AI / VFX teams"
+      ],
+      "credits": [
+        [
+          "Production",
+          "Digital Stage"
+        ],
+        [
+          "Robert Anghel",
+          "Producer"
+        ]
+      ],
+      "creditScope": "Production role confirmed by Robert Anghel. Project descriptions and media from the Digital Stage portfolio."
+    },
+    "ro": {
+      "projectType": "Reclamă hibridă",
+      "outcome": "Un film de 12 secunde și materialul înainte de postproducție.",
+      "note": "Ada WWE pentru eMAG Crazy Days: actori filmați, integrați într-o arenă de wrestling. Filmul final și cadrele originale arată transformarea din postproducție.",
       "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
       "discipline": "Producție / Coordonarea echipei",
       "work": [
@@ -288,12 +617,24 @@ export const digitalstageProjects: readonly PortfolioProject[] = [
   },
   {
     "id": "digitalstage-nutline",
-    "title": "Nutline / Three short spots",
+    "title": "Nutline / Seasonal films & Christmas",
     "classification": "AI VIDEO",
     "studio": "Digital Stage",
-    "image": "/digitalstage/media/work-thumbnails/nutline-football-custom.jpg",
+    "image": "/digitalstage/media/work-thumbnails/nutline-christmas-v2.jpg",
     "logo": "/digitalstage/logos/nutline.png",
     "media": [
+      {
+        "type": "video",
+        "src": "/digitalstage/media/nutline/christmas-1x1.mp4",
+        "poster": "/digitalstage/media/nutline/christmas-still-v2.png",
+        "label": "Christmas / 1:1"
+      },
+      {
+        "type": "video",
+        "src": "/digitalstage/media/nutline/christmas-4x5.mp4",
+        "poster": "/digitalstage/media/nutline/christmas-4x5-poster.jpg",
+        "label": "Christmas / 4:5"
+      },
       {
         "type": "video",
         "src": "/digitalstage/media/nutline/football.mp4",
@@ -314,9 +655,9 @@ export const digitalstageProjects: readonly PortfolioProject[] = [
       }
     ],
     "en": {
-      "projectType": "Three short spots",
-      "outcome": "3 FILMS",
-      "note": "Three short Nutline spots follow the brand’s squirrel through football, summer and back-to-school moments.",
+      "projectType": "Seasonal AI films",
+      "outcome": "4 FILMS · CHRISTMAS IN 2 FORMATS",
+      "note": "Character-led Nutline films across football, summer, back-to-school and Christmas. Explore the Christmas film in square and portrait formats.",
       "role": "Producer, coordinating a team across retouching, video and hybrid AI / VFX production.",
       "discipline": "Production / Team coordination",
       "work": [
@@ -336,9 +677,9 @@ export const digitalstageProjects: readonly PortfolioProject[] = [
       "creditScope": "Production role confirmed by Robert Anghel. Project descriptions and media from the Digital Stage portfolio."
     },
     "ro": {
-      "projectType": "Trei spoturi scurte AI",
-      "outcome": "Trei filme.",
-      "note": "Trei spoturi Nutline urmăresc veverița brandului în momente de fotbal, vară și întoarcere la școală.",
+      "projectType": "Filme AI de sezon",
+      "outcome": "Patru filme, cu spotul de Crăciun în două formate.",
+      "note": "Filme Nutline cu personajul brandului, de la fotbal, vară și întoarcerea la școală până la Crăciun. Filmul de Crăciun este prezentat în formatele 1:1 și 4:5.",
       "role": "Producer, cu coordonarea unei echipe de retuș, video și producție hibridă AI / VFX.",
       "discipline": "Producție / Coordonarea echipei",
       "work": [
@@ -356,7 +697,8 @@ export const digitalstageProjects: readonly PortfolioProject[] = [
         ]
       ],
       "creditScope": "Rol de producție confirmat de Robert Anghel. Descrierile și materialele provin din portofoliul Digital Stage."
-    }
+    },
+    "year": 2026
   },
   {
     "id": "digitalstage-heineken",

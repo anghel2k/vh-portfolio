@@ -6,7 +6,9 @@ import { digitalstageProjects } from "./digitalstageProjects";
 import { imageDimensions } from "./imageDimensions";
 import { useReducedMotion } from "./useReducedMotion";
 
-const projects = [...framebreedProjects, ...digitalstageProjects];
+const projects = [...framebreedProjects, ...digitalstageProjects].filter(
+  (project, index, all) => all.findIndex(item => item.logo === project.logo) === index,
+);
 
 export default function ClientLogoRail({ language }: { language: "en" | "ro" }) {
   const [visible, setVisible] = useState(false);
@@ -79,7 +81,7 @@ export default function ClientLogoRail({ language }: { language: "en" | "ro" }) 
       <div className="clientLogoTrack">
         {[0, 1].map(copy => <div className="clientLogoGroup" aria-hidden={copy === 1 ? true : undefined} key={copy}>
           {projects.map(project => <span className="clientLogo" data-brand={project.id} key={project.id}>
-            <img {...imageDimensions(project.logo)} src={project.logo} alt={copy === 0 ? project.title : ""} loading="lazy" decoding="async" />
+            <img {...imageDimensions(project.logo)} src={project.logo} sizes="140px" alt={copy === 0 ? project.title : ""} loading="lazy" decoding="async" />
           </span>)}
         </div>)}
       </div>

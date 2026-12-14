@@ -1263,5 +1263,229 @@ export const responsiveImages: Record<string, { src: string; width: number }[]> 
       "src": "/optimized/fc34367e7bfd-1600.webp",
       "width": 1600
     }
+  ],
+  "/digitalstage/logos/old-spice.png": [
+    {
+      "src": "/optimized/fba8aaa2fb25-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/fba8aaa2fb25-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/fba8aaa2fb25-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/digitalstage/media/croco-christmas/poster.jpg": [
+    {
+      "src": "/optimized/5b3b0340fa68-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/5b3b0340fa68-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/5b3b0340fa68-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/emag-crazy-days/ada-wwe-before-poster.jpg": [
+    {
+      "src": "/optimized/c630e782bb88-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/c630e782bb88-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/c630e782bb88-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/emag-crazy-days/ada-wwe-poster.jpg": [
+    {
+      "src": "/optimized/180f18fb94f1-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/180f18fb94f1-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/180f18fb94f1-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/kaufland-mamica/social-poster.jpg": [
+    {
+      "src": "/optimized/9e06f06d73ad-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/9e06f06d73ad-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/9e06f06d73ad-1080.webp",
+      "width": 1080
+    }
+  ],
+  "/digitalstage/media/kaufland-mamica/tv-poster.jpg": [
+    {
+      "src": "/optimized/50e7e2ba3ab5-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/50e7e2ba3ab5-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/50e7e2ba3ab5-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/nutline/christmas-4x5-poster.jpg": [
+    {
+      "src": "/optimized/2018245b97a8-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/2018245b97a8-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/2018245b97a8-1080.webp",
+      "width": 1080
+    }
+  ],
+  "/digitalstage/media/nutline/christmas-still-v2.png": [
+    {
+      "src": "/optimized/83986ef284c7-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/83986ef284c7-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/83986ef284c7-1080.webp",
+      "width": 1080
+    }
+  ],
+  "/digitalstage/media/oak/sofa-poster.jpg": [
+    {
+      "src": "/optimized/d4e6a402dd8f-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/d4e6a402dd8f-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/d4e6a402dd8f-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/oak/table-poster.jpg": [
+    {
+      "src": "/optimized/2f47c6efebbb-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/2f47c6efebbb-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/2f47c6efebbb-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/oak/thumbnail.jpg": [
+    {
+      "src": "/optimized/a9ce375548c4-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/a9ce375548c4-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/a9ce375548c4-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/old-spice/making-of-poster.jpg": [
+    {
+      "src": "/optimized/b8e3c94cf6a9-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/b8e3c94cf6a9-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/b8e3c94cf6a9-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/old-spice/poster-v2.jpg": [
+    {
+      "src": "/optimized/1ed90a1a5fe7-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/1ed90a1a5fe7-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/1ed90a1a5fe7-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/work-thumbnails/emag-crazy-days-v2.jpg": [
+    {
+      "src": "/optimized/4d4e5cfea751-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/4d4e5cfea751-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/4d4e5cfea751-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/digitalstage/media/work-thumbnails/nutline-christmas-v2.jpg": [
+    {
+      "src": "/optimized/ccabcf14e948-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/ccabcf14e948-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/ccabcf14e948-1080.webp",
+      "width": 1080
+    }
+  ],
+  "/digitalstage/media/work-thumbnails/old-spice-custom.jpg": [
+    {
+      "src": "/optimized/8478ba030c71-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/optimized/8478ba030c71-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/optimized/8478ba030c71-1600.webp",
+      "width": 1600
+    }
   ]
 };
