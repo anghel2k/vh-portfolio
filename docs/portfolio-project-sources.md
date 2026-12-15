@@ -86,3 +86,10 @@ Validation: production build/TypeScript pass; 200 responsive layout states, 80 a
 Summary panels now stretch to equal row height. Shared 16px desktop / 12px mobile column spacing aligns summary, media, credits and previous/next navigation. Credits use two equal columns with equal row heights; section headings and unpaired final credits occupy the full row. On mobile credits stack, with no empty column. Task lists use the full row for an unpaired final task. Cards grow with their content; no fixed text height or clipping. Existing project content and focus behavior are preserved.
 
 Validation: 200 responsive layout states, including measured summary-height equality and complete credit-row geometry, 80 axe states and keyboard/media/navigation checks for all 20 projects pass. Desktop top/bottom and mobile bottom screenshots reviewed. Production build and TypeScript pass. Build security notification resolved with Next 16.4.2 → 16.4.6 patch update; package audit reports zero vulnerabilities. Results: `project-alignment-2026-12-15.json`.
+
+
+## Language selector alignment — 15 December 2026
+
+Resolved a 40px container with 44px children, which clipped the selected segment and focus outline. Selector is now 50px high with 3px insets and two equal 44px targets. Header shell grows to accommodate it; mobile menu uses the same dimensions. Focus uses an inset outline, preserving visible keyboard feedback. Removed the conflicting late minimum-size override.
+
+Validation: production build/TypeScript pass. EN/RO at 320/390/700/768/1024/1440px: equal button dimensions, centered labels, contained targets, keyboard focus, language switching and mobile menu dismissal pass. Four full-page axe states pass; no horizontal overflow or runtime errors. Desktop and mobile menu screenshots reviewed.
