@@ -79,3 +79,10 @@ Validation: build and TypeScript pass; 48 responsive project states across EN/RO
 Reduced case-study heading sizes, outer spacing, task-card padding and credit-grid gaps. Context/facts and personal contribution sit side by side from 1000px, stacking on narrower screens. Logos in the light project-detail layer use a charcoal filter; gallery and ribbon logos retain their existing treatment. All project copy, media and credits remain intact. Outcome is an ordinary content block rather than a nested complementary landmark.
 
 Validation: production build/TypeScript pass; 200 responsive layout states, 80 axe accessibility states and keyboard/nested-viewer/navigation checks for all 20 projects pass. No runtime errors or residual inert background. Detailed results in `project-layout-2026-12-14.json`.
+
+
+## Project card alignment — 15 December 2026
+
+Summary panels now stretch to equal row height. Shared 16px desktop / 12px mobile column spacing aligns summary, media, credits and previous/next navigation. Credits use two equal columns with equal row heights; section headings and unpaired final credits occupy the full row. On mobile credits stack, with no empty column. Task lists use the full row for an unpaired final task. Cards grow with their content; no fixed text height or clipping. Existing project content and focus behavior are preserved.
+
+Validation: 200 responsive layout states, including measured summary-height equality and complete credit-row geometry, 80 axe states and keyboard/media/navigation checks for all 20 projects pass. Desktop top/bottom and mobile bottom screenshots reviewed. Production build and TypeScript pass. Build security notification resolved with Next 16.4.2 → 16.4.6 patch update; package audit reports zero vulnerabilities. Results: `project-alignment-2026-12-15.json`.
