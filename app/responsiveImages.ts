@@ -2,21 +2,21 @@
 export const responsiveImages: Record<string, { src: string; width: number }[]> = {
   "/cv/Robert_Anghel_CV_EN-preview.png": [
     {
-      "src": "/optimized/cd18fdfe05b8-480.webp",
+      "src": "/optimized/652fc4fbdccd-480.webp",
       "width": 480
     },
     {
-      "src": "/optimized/cd18fdfe05b8-928.webp",
+      "src": "/optimized/652fc4fbdccd-928.webp",
       "width": 928
     }
   ],
   "/cv/Robert_Anghel_CV_RO-preview.png": [
     {
-      "src": "/optimized/9b402ae20027-480.webp",
+      "src": "/optimized/ce5a3c4e88b0-480.webp",
       "width": 480
     },
     {
-      "src": "/optimized/9b402ae20027-928.webp",
+      "src": "/optimized/ce5a3c4e88b0-928.webp",
       "width": 928
     }
   ],

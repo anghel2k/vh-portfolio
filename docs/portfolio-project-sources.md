@@ -93,3 +93,10 @@ Validation: 200 responsive layout states, including measured summary-height equa
 Resolved a 40px container with 44px children, which clipped the selected segment and focus outline. Selector is now 50px high with 3px insets and two equal 44px targets. Header shell grows to accommodate it; mobile menu uses the same dimensions. Focus uses an inset outline, preserving visible keyboard feedback. Removed the conflicting late minimum-size override.
 
 Validation: production build/TypeScript pass. EN/RO at 320/390/700/768/1024/1440px: equal button dimensions, centered labels, contained targets, keyboard focus, language switching and mobile menu dismissal pass. Four full-page axe states pass; no horizontal overflow or runtime errors. Desktop and mobile menu screenshots reviewed.
+
+
+## CV refresh — 17 December 2026
+
+English PDF is the exact user attachment `Robert_Anghel_CV_EN (4).pdf`, SHA-256 prefix `50711788b4c6`. Romanian PDF is the corresponding latest consulting edition from `CV_Consultanta_2026-12-14/Robert_Anghel_CV_RO.pdf`, SHA-256 prefix `7f484e258b4f`. Source documents are preserved unmodified. Both PDFs contain two pages; removed the outdated one-page description from EN/RO website copy. Refreshed first-page PNG previews and four responsive WebP candidates with new immutable filenames; existing optimized assets remain intact. Updated PDF/preview query versions and homepage sitemap date.
+
+Validation: all four source PDF pages rendered and reviewed. Production build/TypeScript pass. Both download buttons deliver files byte-for-byte identical to their selected sources, with correct PDF content type and names. Preview/open/download URLs agree. EN desktop and RO mobile previews decode, use refreshed responsive images, and show no horizontal overflow or runtime errors.

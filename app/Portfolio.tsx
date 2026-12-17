@@ -20,8 +20,8 @@ import { framebreedProjects } from "./framebreedProjects";
 type Language = "en" | "ro";
 
 const cvVersions = [
-  { language: "ro", pdf: "/cv/Robert_Anghel_CV_RO.pdf?v=84251e4d1443", preview: "/cv/Robert_Anghel_CV_RO-preview.png?v=84251e4d1443", fileName: "Robert_Anghel_CV_RO.pdf" },
-  { language: "en", pdf: "/cv/Robert_Anghel_CV_EN.pdf?v=c3aaba5056ea", preview: "/cv/Robert_Anghel_CV_EN-preview.png?v=c3aaba5056ea", fileName: "Robert_Anghel_CV_EN.pdf" },
+  { language: "ro", pdf: "/cv/Robert_Anghel_CV_RO.pdf?v=7f484e258b4f", preview: "/cv/Robert_Anghel_CV_RO-preview.png?v=7f484e258b4f", fileName: "Robert_Anghel_CV_RO.pdf" },
+  { language: "en", pdf: "/cv/Robert_Anghel_CV_EN.pdf?v=50711788b4c6", preview: "/cv/Robert_Anghel_CV_EN-preview.png?v=50711788b4c6", fileName: "Robert_Anghel_CV_EN.pdf" },
 ] as const;
 
 const trandingProjects = [
@@ -202,7 +202,7 @@ const copy = {
     skillsTools: "Tools / Platforms / Workflows",
     cvEyebrow: "Resume / PDF",
     cvTitle: "Resume",
-    cvLead: "A concise one-page overview of my experience, available in Romanian and English.",
+    cvLead: "My latest CV, available in English and Romanian.",
     cvPreview: "Preview Robert Anghel resume",
     cvOpen: "Open PDF",
     cvDownload: "Download PDF",
@@ -314,7 +314,7 @@ const copy = {
     skillsTools: "Instrumente / Platforme / Workflow-uri",
     cvEyebrow: "CV / PDF",
     cvTitle: "CV",
-    cvLead: "O prezentare concisă, de o pagină, a experienței mele, disponibilă în română și engleză.",
+    cvLead: "CV-ul meu actualizat, disponibil în engleză și română.",
     cvPreview: "Previzualizare CV Robert Anghel",
     cvOpen: "Deschide PDF",
     cvDownload: "Descarcă PDF",
